@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brandon Colbert — Author</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Primary">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"></span>
+        Brandon Colbert
+      </a>
+      <ul class="nav-links">
+        <li><a class="active" href="index.html">Bio</a></li>
+        <li><a href="works.html">Works</a></li>
+        <li><a href="blog.html">Blog</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Novelist &amp; Essayist</p>
+        <h1>Stories forged in deep water and quiet voltage.</h1>
+        <p>
+          Brandon Colbert writes speculative historical fiction and essays on memory,
+          cartography, and coastal industry. Their novels explore the fragile bargains
+          between empires and the people who keep their lanterns lit.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="works.html">Explore Works</a>
+          <a class="btn btn-ghost" href="blog.html">Read the Blog</a>
+        </div>
+      </div>
+      <aside class="portrait-card">
+        <div class="portrait-placeholder" aria-hidden="true">BC</div>
+        <p class="portrait-caption">Replace with an author portrait image.</p>
+      </aside>
+    </section>
+
+    <section class="bio-grid">
+      <article class="panel">
+        <p class="eyebrow">Biography</p>
+        <h2>About the Author</h2>
+        <p>
+          Raised between a rainy shipyard town and a university archive, Brandon Colbert
+          spent a decade restoring maritime logs before publishing their debut novel,
+          <em>The Brass Meridian</em>. Their work blends archival precision with mythic
+          tension.
+        </p>
+        <p>
+          When they aren't drafting chapters by hand, they contribute long-form notes
+          on translation, bookbinding, and nocturnal cities.
+        </p>
+      </article>
+
+      <aside class="panel">
+        <p class="eyebrow">At a Glance</p>
+        <h2>Details</h2>
+        <ul class="facts">
+          <li><span>Genres</span><strong>Speculative, Historical</strong></li>
+          <li><span>Based In</span><strong>Pacific Northwest</strong></li>
+          <li><span>Representation</span><strong>Harbor &amp; Reed Literary</strong></li>
+          <li><span>Contact</span><a href="mailto:hello@example.com">hello@example.com</a></li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="panel newsletter">
+      <div>
+        <p class="eyebrow">Dispatches</p>
+        <h2>Occasional Letters</h2>
+        <p class="lead">Release dates, deleted scenes, and reading notes—no algorithms.</p>
+      </div>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset();">
+        <label for="email" class="sr-only" hidden>Email address</label>
+        <input id="email" type="email" placeholder="you@example.com" required />
+        <button class="btn btn-primary" type="submit">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <span>&copy; 2026 Brandon Colbert. All rights reserved.</span>
+      <span><a href="works.html">Works</a> &middot; <a href="blog.html">Blog</a></span>
+    </div>
+  </footer>
+</body>
+</html>
