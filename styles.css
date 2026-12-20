@@ -57,11 +57,14 @@ a:hover { color: white; }
 .nav-wrap { padding-block: 1.3rem; }
 .brand, .nav-links a, .btn { text-decoration: none; color: var(--cream); }
 .brand { display: flex; align-items: center; gap: .75rem; font: 600 1.8rem/1.2 var(--display); color: var(--gold); }
-.brand-mark {
-  width: 1.3rem;
-  aspect-ratio: 1;
-  background: var(--gold);
-  clip-path: polygon(50% 0,60% 39%,98% 50%,60% 61%,50% 100%,40% 61%,2% 50%,40% 39%);
+.brand-mark { width: 4.5rem; height: 3.6rem; }
+.imprint {
+  display: block;
+  margin-top: .2rem;
+  font: .7rem/1.3 var(--text);
+  text-transform: uppercase;
+  letter-spacing: .26em;
+  text-align: center;
 }
 .nav-links { list-style: none; margin: 0; padding: 0; gap: clamp(1rem, 3vw, 3rem); }
 .nav-links a, .btn, .footer-wrap, .post-date, input, .facts {

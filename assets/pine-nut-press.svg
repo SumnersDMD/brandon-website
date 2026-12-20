@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-10 0 100 80" fill="#e4be79">
+  <title>Pine Nut Press</title>
+  <desc>Three snowcapped Great Basin peaks rise from the pages of an open book.</desc>
+  <path fill-rule="evenodd" d="M4 47 21 21 27 28 41 5 55 29 62 20 76 47Q55 46 40 56 25 46 4 47Z
+    M29 31 41 11 52 31 44 25 40 31 37 25Z
+    M12 40 21 26 25 31 21 37 20 33Z
+    M57 32 62 25 70 40 63 33 60 37Z
+    M16 45 34 29 23 45Z
+    M43 31 59 45 53 45Z"/>
+  <path d="M-3 50Q22 49 39 59V69Q22 60 -3 61ZM83 50Q58 49 41 59V69Q58 60 83 61Z"/>
+  <path d="M-9 55H-6V64Q21 63 40 72 59 63 86 64V55H89V68Q60 66 43 76H37Q20 66 -9 68Z"/>
+</svg>
