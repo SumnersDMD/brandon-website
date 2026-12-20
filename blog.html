@@ -23,33 +23,63 @@
   </header>
 
   <main class="container">
-    <section class="page-header">
-      <p class="eyebrow">Notebook</p>
-      <h1>Blog &amp; Essays</h1>
-      <p class="lead">
-        Latest posts from <a id="publication" href="https://brandoncolbert.substack.com/">Fiery Horses on Substack</a>.
-      </p>
+    <section class="page-header masthead">
+      <div>
+        <p class="eyebrow">Brandon Colbert on Substack</p>
+        <h1>Fiery Horses</h1>
+      </div>
+      <div class="lead">
+        <p id="description">Essays and stories about faith, literature, farming and the outdoors.</p>
+        <a class="btn btn-ghost" href="#subscribe">Subscribe</a>
+      </div>
+    </section>
+    <div id="featured"></div>
+    <section class="picks">
+      <h2>Editor’s picks</h2>
+      <ul>
+        <li><a href="https://brandoncolbert.substack.com/p/sheepherder">Sheepherder</a></li>
+        <li><a href="https://brandoncolbert.substack.com/p/whos-afraid-of-deconstruction">Who’s Afraid of Deconstruction?</a></li>
+        <li><a href="https://brandoncolbert.substack.com/p/having-a-hobby-im-not-good-at">Having A Hobby I’m Not Good At</a></li>
+      </ul>
     </section>
 
-    <section id="substack-feed" aria-label="Latest posts" aria-live="polite">
-      <p>Loading latest posts…</p>
+    <section class="journal" aria-labelledby="latest">
+      <h2 id="latest">Recent writings</h2>
+      <div class="filters" hidden>
+        <input type="search" aria-label="Search recent writings" placeholder="Search recent writings" />
+        <select aria-label="Filter by topic"><option value="">All topics</option></select>
+        <button type="button">Reset</button>
+      </div>
+      <p id="feed-status" role="status">Loading posts…</p>
+      <div id="substack-feed"></div>
+      <div class="journal-links">
+        <button id="more" class="btn btn-primary" hidden>Show more posts</button>
+        <a href="https://brandoncolbert.substack.com/archive">Browse the archive &rarr;</a>
+      </div>
     </section>
-    <template id="post-template">
-      <article class="post-card">
-        <img alt="" loading="lazy" />
-        <time class="post-date"></time>
-        <h2><a target="_blank" rel="noopener"></a></h2>
-        <p></p>
-        <a target="_blank" rel="noopener">Read post &rarr;</a>
-      </article>
-    </template>
+
+    <section class="panel newsletter" id="subscribe">
+      <div>
+        <p class="eyebrow">Fiery Horses</p>
+        <h2>Letters from Brandon</h2>
+        <p class="lead">Get new essays and stories by email.</p>
+        <a href="https://brandoncolbert.substack.com/subscribe">Subscribe on Substack &rarr;</a>
+      </div>
+      <iframe title="Subscribe to Fiery Horses" loading="lazy"
+        src="https://brandoncolbert.substack.com/embed" width="480" height="320"></iframe>
+    </section>
+
+    <dialog id="reader" aria-labelledby="reader-title">
+      <form method="dialog"><button autofocus>Close &times;</button></form>
+      <article></article>
+    </dialog>
     <script src="substack.js"></script>
   </main>
 
   <footer class="site-footer">
     <div class="footer-wrap">
       <span>&copy; 2026 Brandon Colbert. All rights reserved.</span>
-      <span><a href="index.html">Bio</a> &middot; <a href="works.html">Works</a></span>
+      <span><a href="index.html">Bio</a> &middot; <a href="works.html">Works</a> &middot; <a href="reading-list.html">Reading list</a></span>
     </div>
   </footer>
 </body>

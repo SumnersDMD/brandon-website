@@ -48,7 +48,7 @@
           Theological Seminary and teaches middle school English.
         </p>
         <p>
-          In addition to writing fiction, he writes on Substack at <em>Fiery Horses</em>.
+          In addition to writing fiction, he writes on Substack at <a href="https://brandoncolbert.substack.com/"><em>Fiery Horses</em></a>.
           When he's not writing, he's working on his homestead in the Great Basin,
           exploring the outdoors, and spending time with his family.
         </p>
@@ -59,31 +59,44 @@
         <h2>Details</h2>
         <ul class="facts">
           <li><span>Genres</span><strong>Speculative, Historical</strong></li>
-          <li><span>Based In</span><strong>Tahoe</strong></li>
+          <li><span>Based In</span><strong>Carson Valley, Nevada</strong></li>
           <li><span>Representation</span><strong>Sierra Business Collective</strong></li>
           <li><span>Contact</span><a href="mailto:hello@brandoncolbertauthor.com">hello@brandoncolbertauthor.com</a></li>
         </ul>
       </aside>
     </section>
 
-    <section class="panel newsletter">
-      <div>
-        <p class="eyebrow">Dispatches</p>
-        <h2>Occasional Letters</h2>
-        <p class="lead">Release dates, deleted scenes, and reading notes—no algorithms.</p>
+    <section class="journal" aria-labelledby="latest">
+      <h2 id="latest">Latest from Fiery Horses</h2>
+      <p id="feed-status" role="status">Loading posts…</p>
+      <div id="substack-feed"></div>
+      <div class="journal-links">
+        <a href="blog.html">Explore all writings &rarr;</a>
       </div>
-      <form class="newsletter-form" onsubmit="event.preventDefault(); this.reset();">
-        <label for="email" class="sr-only" hidden>Email address</label>
-        <input id="email" type="email" placeholder="you@example.com" required />
-        <button class="btn btn-primary" type="submit">Subscribe</button>
-      </form>
     </section>
+
+    <section class="panel newsletter" id="subscribe">
+      <div>
+        <p class="eyebrow">Fiery Horses</p>
+        <h2>Letters from Brandon</h2>
+        <p class="lead">Get new essays and stories by email.</p>
+        <a href="https://brandoncolbert.substack.com/subscribe">Subscribe on Substack &rarr;</a>
+      </div>
+      <iframe title="Subscribe to Fiery Horses" loading="lazy"
+        src="https://brandoncolbert.substack.com/embed" width="480" height="320"></iframe>
+    </section>
+
+    <dialog id="reader" aria-labelledby="reader-title">
+      <form method="dialog"><button autofocus>Close &times;</button></form>
+      <article></article>
+    </dialog>
+    <script src="substack.js"></script>
   </main>
 
   <footer class="site-footer">
     <div class="footer-wrap">
       <span>&copy; 2026 Brandon Colbert. All rights reserved.</span>
-      <span><a href="works.html">Works</a> &middot; <a href="blog.html">Blog</a></span>
+      <span><a href="works.html">Works</a> &middot; <a href="blog.html">Blog</a> &middot; <a href="reading-list.html">Reading list</a></span>
     </div>
   </footer>
 </body>
