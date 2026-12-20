@@ -16,7 +16,8 @@
       <ul class="nav-links">
         <li><a href="index.html">Bio</a></li>
         <li><a href="works.html">Works</a></li>
-        <li><a class="active" href="blog.html">Blog</a></li>
+        <li><a class="active" aria-current="page" href="blog.html">Blog</a></li>
+        <li><a href="reading-list.html">Reading list</a></li>
       </ul>
     </nav>
   </header>
@@ -26,45 +27,23 @@
       <p class="eyebrow">Notebook</p>
       <h1>Blog &amp; Essays</h1>
       <p class="lead">
-        Field notes from research trips, revision postmortems, and thoughts on craft.
+        Latest posts from <a id="publication" href="https://brandoncolbert.substack.com/">Fiery Horses on Substack</a>.
       </p>
     </section>
 
-    <section class="post-list">
-      <article class="post-card">
-        <div class="meta">Craft</div>
-        <h2>Why I Cut Every Opening Prologue</h2>
-        <div class="post-date">November 14, 2026 &middot; 5 min read</div>
-        <p>
-          Most prologues are throat-clearing disguised as mystery. When I moved the
-          shipwreck scene to chapter three, the tension finally had room to breathe
-          against the quieter domestic scenes.
-        </p>
-        <a href="works.html">Related: The Brass Meridian &rarr;</a>
-      </article>
-
-      <article class="post-card">
-        <div class="meta">Research</div>
-        <h2>Margins That Outlive the Map</h2>
-        <div class="post-date">September 28, 2026 &middot; 7 min read</div>
-        <p>
-          Nineteenth-century hydrographers left their sharpest warnings in pencil along
-          the borders—shoals, shifting currents, and rumors of salvage rights. Those
-          marginalia became the backbone of my setting bible.
-        </p>
-        <a href="index.html">Back to Bio &rarr;</a>
-      </article>
-
-      <article class="post-card">
-        <div class="meta">Studio Log</div>
-        <h2>Drafting in Two Passes</h2>
-        <div class="post-date">July 9, 2026 &middot; 4 min read</div>
-        <p>
-          Pass one chases momentum and dialogue without stopping for footnotes. Pass
-          two restores sensory texture, lighting cues, and recurring motifs.
-        </p>
-      </article>
+    <section id="substack-feed" aria-label="Latest posts" aria-live="polite">
+      <p>Loading latest posts…</p>
     </section>
+    <template id="post-template">
+      <article class="post-card">
+        <img alt="" loading="lazy" />
+        <time class="post-date"></time>
+        <h2><a target="_blank" rel="noopener"></a></h2>
+        <p></p>
+        <a target="_blank" rel="noopener">Read post &rarr;</a>
+      </article>
+    </template>
+    <script src="substack.js"></script>
   </main>
 
   <footer class="site-footer">
