@@ -148,7 +148,7 @@ input { min-width: 0; padding: .85rem 1rem; border: 1px solid var(--cream); back
 .book-cover { width: min(65%, 210px); margin: 2.5rem auto; box-shadow: 9px 14px 22px #1118; }
 .books a { display: inline-block; margin-top: 1rem; }
 .shelf { display: grid; grid-template-columns: 1fr 1fr; }
-.shelf .card + .card { background: #e9d8b9; }
+.shelf .card { background: #e9d8b9; }
 .shelf h3 { border-top: 1px solid var(--rule); padding-top: 1.75rem; margin-top: 1.75rem; color: var(--mahogany); }
 #substack-feed {
   display: grid;
@@ -254,4 +254,74 @@ body:has(#reader[open]) { overflow: hidden; }
   .picks li + li { margin-top: .8rem; }
   .newsletter { padding: 1rem; }
   .newsletter iframe { height: 380px; }
+}
+
+/* Gilt lettering and the ribbon marking the current page */
+@supports (background-clip: text) {
+  .brand > span, .hero h1 em, .page-header h1 {
+    background: linear-gradient(112deg, #d69e51, #fff0b9 24%, #d6a45f 40%, #ffe5a1 54%, #ffeec3 58%, #d59e58 76%, #f6d68e);
+    background-clip: text;
+    color: transparent;
+  }
+}
+.nav-links .active {
+  position: relative;
+  isolation: isolate;
+  border: 0;
+  color: #fff2d3;
+}
+.nav-links .active::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: -2.55rem -.85rem -2.15rem;
+  background: var(--grain), linear-gradient(90deg, #591d29, #ac5960 5%, #792b3a 6%, #923848 50%, #792b3a 94%, #ac5960 95%, #591d29);
+  clip-path: polygon(0 0,100% 0,100% 100%,50% 88%,0 100%);
+}
+@media (max-width: 900px) {
+  .nav-links .active::before { inset-inline: -.5rem; }
+}
+@media (max-width: 760px) {
+  .nav-links .active::before { inset: -.35rem -.35rem -1.05rem; }
+  .nav-links a { font-size: clamp(.84rem, 4vw, 1rem); }
+}
+
+.site-footer::before {
+  content: "";
+  display: block;
+  width: 11rem;
+  height: 4rem;
+  margin: 1.5rem auto 0;
+  background: url(assets/range.svg) center / contain no-repeat;
+}
+.bookplate {
+  margin: var(--pad);
+  padding: 2rem 1rem;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: .85rem;
+  text-align: center;
+  background: var(--grain), var(--navy);
+  color: #edcb91;
+  border: 4px double #d1a569;
+  outline: 1px solid #d1a569;
+  outline-offset: -10px;
+}
+.bookplate img { width: min(100%, 15rem); height: auto; }
+.bookplate span, .bookplate small {
+  font-size: .75rem;
+  text-transform: uppercase;
+  letter-spacing: .24em;
+}
+.bookplate strong { font: italic 600 clamp(1.7rem, 3vw, 2.6rem)/1.1 var(--display); }
+@media (prefers-reduced-motion: no-preference) {
+  main { animation: open-page .35s ease-out; }
+  @keyframes open-page {
+    from { opacity: 0; transform: translateY(7px); }
+  }
+}
+@media (forced-colors: active) {
+  .brand > span, .hero h1 em, .page-header h1 { color: CanvasText; }
+  .nav-links .active { text-decoration: underline; }
 }
