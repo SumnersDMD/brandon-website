@@ -57,7 +57,12 @@ a:hover { color: white; }
 .nav-wrap { padding-block: 1.3rem; }
 .brand, .nav-links a, .btn { text-decoration: none; color: var(--cream); }
 .brand { display: flex; align-items: center; gap: .75rem; font: 600 1.8rem/1.2 var(--display); color: var(--gold); }
-.brand-mark { width: 4.5rem; height: 3.6rem; }
+.brand-mark {
+  width: 5.25rem;
+  height: 5.25rem;
+  object-fit: contain;
+  border-radius: .25rem;
+}
 .imprint {
   display: block;
   margin-top: .2rem;
@@ -166,6 +171,12 @@ input { min-width: 0; padding: .85rem 1rem; border: 1px solid var(--cream); back
 .post-date { color: #675645; }
 .site-footer { margin-top: 4rem; border-top: 1px solid var(--rule); }
 .footer-wrap { padding: 2rem 0; flex-wrap: wrap; color: #d7c5aa; }
+.footer-logo {
+  width: 8rem;
+  height: 8rem;
+  object-fit: contain;
+  border-radius: .25rem;
+}
 @media (max-width: 900px) {
   .bio-grid, .shelf { grid-template-columns: 1fr; }
   .hero { gap: 4%; }
@@ -286,14 +297,6 @@ body:has(#reader[open]) { overflow: hidden; }
   .nav-links a { font-size: clamp(.84rem, 4vw, 1rem); }
 }
 
-.site-footer::before {
-  content: "";
-  display: block;
-  width: 11rem;
-  height: 4rem;
-  margin: 1.5rem auto 0;
-  background: url(assets/range.svg) center / contain no-repeat;
-}
 .bookplate {
   margin: var(--pad);
   padding: 2rem 1rem;
